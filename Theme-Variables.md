@@ -1,5 +1,28 @@
-## Window app variables
+## Palettes
+Colors are arranged from highest contrast being 1 to lowest contrast being 5. A "2" is used to indicate that something is active, and "1" is only used as a trim or detail.
+#### `--color-primary-1`
+#### `--color-primary-2`
+#### `--color-primary-3`
+#### `--color-primary-4`
+#### `--color-primary-5`
+Any color can be used, but for many themes this is a red or warm tone.
 
+#### `--color-secondary-1`
+#### `--color-secondary-2`
+#### `--color-secondary-3`
+#### `--color-secondary-4`
+#### `--color-secondary-5`
+Any color can be used, but for many themes this is a blue or cool tone.
+
+#### `--text-color-1`
+#### `--text-color-2`
+#### `--text-color-3`
+#### `--text-color-4`
+#### `--text-color-5`
+#### `--text-color-disabled`
+The text color should be legible against the chosen background color.
+
+## Window app variables
 These variables control the styling of `.window-app` style applications, also known as sheets.
 ### `--window-app-background`
 Defines the background for sheets.
@@ -123,15 +146,22 @@ The border color for the thumb that slides around the track.
 ## Accent variables
 This is a contrastive color that is used occasionally, but not frequently in the theme.
 #### `--accent-color`
+The base accent color. Should be suitable as the background in a button.
+#### `--accent-color-light`
+A light variation of the accent color. Should be suitable as the active/hover state of a button, or as a border.
 #### `--accent-color-dark`
+A dark variation of the accent color. Should be suitable as a border.
 #### `--accent-text-color`
+A text color that is readable on top of the accent colors.
 
 ## Other variables
 
-### `--sheet`
-### `--ornamentation`:
-### `--box-shadow`:
-### `--icon-border-color`:
-
-# Core CSS Variables
-# System CSS Variables
+#### `--sheet-light`
+#### `--sheet-dark`
+These background variables correspond to the CRB light and dark theme backdrops.
+#### `--ornamentation`
+TBD
+#### `--box-shadow`
+TBD
+#### `--icon-border-color`
+This color is used for outlining icons of various kinds. Icons are also frequently apps, and thus have a box-shadow.
