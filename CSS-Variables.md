@@ -78,3 +78,6 @@ These variables control the styling of `.window-app` style applications, also kn
 ### `--ornamentation`:
 ### `--box-shadow`:
 ### `--icon-border-color`:
+
+# Core CSS Variables
+# System CSS Variables
