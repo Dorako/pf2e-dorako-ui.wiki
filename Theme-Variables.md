@@ -1,4 +1,4 @@
-## Palettes
+# Palettes
 Colors are arranged from highest contrast being 1 to lowest contrast being 5. A "2" is used to indicate that something is active, and "1" is only used as a trim or detail.
 #### `--color-primary-1`
 #### `--color-primary-2`
@@ -22,19 +22,19 @@ Any color can be used, but for many themes this is a blue or cool tone.
 #### `--text-color-disabled`
 The text color should be legible against the chosen background color.
 
-## Window app variables
+# Window app variables
 These variables control the styling of `.window-app` style applications, also known as sheets.
-### `--window-app-background`
+#### `--window-app-background`
 Defines the background for sheets.
 
-### `--window-app-border-color`
+#### `--window-app-border-color`
 Defines the border color for sheets.
 
-### `--window-app-border-style`
+#### `--window-app-border-style`
 Defines the border width for sheets.
 Example values: `0px`, `1px`, `2px`.
 
-### `--window-app-box-shadow`
+#### `--window-app-box-shadow`
 Defines the drop-shadow cast by sheets and tooltips.
 Example value for a simple dark shadow: `0px 5px 10px black, 0px 5px 30px rgba(0,0,0,0.5)`.
 
@@ -42,45 +42,45 @@ Example value for a simple dark shadow: `0px 5px 10px black, 0px 5px 30px rgba(0
 These variables control the styling of interface elements. These include buttons like the Controls or Navigation, or modules that provide "floating-app" style interfaces like TAH, ITT, or Monk's Tokenbar. Button background and border is usually overwritten by button variables, which I'll introduce later.
 This styling also applies to certain UI groupings.
 
-### `--app-background`
+#### `--app-background`
 The background used for apps.
 
-### `--app-border-color`
+#### `--app-border-color`
 The border color, if applicable.
 
-### `--app-border-style`
+#### `--app-border-style`
 The border width.
 
 ## Inline variables
 Inlines in the system are the grey boxes you can click to perform certain actions, like rolling a save or posting a check to chat.
 
-### `--inline-bg`
+#### `--inline-bg`
 The background of inlines.
-### `--inline-border-color`
+#### `--inline-border-color`
 The border color of inlines. Can be set to `transparent`.
-### `--inline-text-color`
+#### `--inline-text-color`
 The text color of inlines.
-### `--inline-icon-color`
+#### `--inline-icon-color`
 The color used for icons associated with an inline, like the condition icon or the post-to-chat icon.
-### `--inline-box-shadow`:
+#### `--inline-box-shadow`:
 The drop shadow cast by an inline. Can be set to `none`.
-### `--inline-text-shadow`:
+#### `--inline-text-shadow`:
 The shadow cast by text and icons in an inline. Can be set to `none`.
 
 ## Input variables
 The input variables govern text input fields, number input fields, and selects (dropdowns).
 
-### `--input-background`
+#### `--input-background`
 The background of an input.
-### `--input-border-color`
+#### `--input-border-color`
 The border color of an input. Can be set to `transparent`.
-### `--input-disabled-background`:
+#### `--input-disabled-background`:
 The background used for disabled inputs.
-### `--input-disabled-border-color`:
+#### `--input-disabled-border-color`:
 The border color used for disabled inputs. Can be set to `transparent`.
-### `--input-focus-outline-color`:
+#### `--input-focus-outline-color`:
 The focus outline color of an input. Is shown when an input is focused by hovering, or being active.
-### `--input-text-color`:
+#### `--input-text-color`:
 The text color for inputs.
 
 ## Button variables
