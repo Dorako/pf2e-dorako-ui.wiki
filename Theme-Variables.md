@@ -1,5 +1,3 @@
-# Dorako UI CSS Variables
-
 ## Window app variables
 
 These variables control the styling of `.window-app` style applications, also known as sheets.
