@@ -32,7 +32,8 @@ Defines the border color for sheets.
 
 #### `--window-app-border-width`
 Defines the border width for sheets.
-Example values: `0px`, `1px`, `2px`, `thick`.
+Example values
+ `0px`, `1px`, `2px`, `thick`.
 
 #### `--window-app-box-shadow`
 Defines the drop-shadow cast by sheets and tooltips.
@@ -62,9 +63,9 @@ The border color of inlines. Can be set to `transparent`.
 The text color of inlines.
 #### `--inline-icon-color`
 The color used for icons associated with an inline, like the condition icon or the post-to-chat icon.
-#### `--inline-box-shadow`:
+#### `--inline-box-shadow`
 The drop shadow cast by an inline. Can be set to `none`.
-#### `--inline-text-shadow`:
+#### `--inline-text-shadow`
 The shadow cast by text and icons in an inline. Can be set to `none`.
 
 ## Input variables
@@ -74,13 +75,13 @@ The input variables govern text input fields, number input fields, and selects (
 The background of an input.
 #### `--input-border-color`
 The border color of an input. Can be set to `transparent`.
-#### `--input-disabled-background`:
+#### `--input-disabled-background`
 The background used for disabled inputs.
-#### `--input-disabled-border-color`:
+#### `--input-disabled-border-color`
 The border color used for disabled inputs. Can be set to `transparent`.
-#### `--input-focus-outline-color`:
+#### `--input-focus-outline-color`
 The focus outline color of an input. Is shown when an input is focused by hovering, or being active.
-#### `--input-text-color`:
+#### `--input-text-color`
 The text color for inputs.
 
 ## Button variables
@@ -131,9 +132,9 @@ A fieldset is a form element that looks like a box with a title, labels on the l
 
 #### `--fieldset-border-color`
 The border color for fieldsets. Can be set to `transparent`.
-### `--fieldset-background-color`:
+### `--fieldset-background-color`
 The background color for fieldsets. Can be set to `transparent`.
-### `--fieldset-legend-color`:
+### `--fieldset-legend-color`
 The text color for the title of the fieldset.
 
 ## Scrollbar variables
