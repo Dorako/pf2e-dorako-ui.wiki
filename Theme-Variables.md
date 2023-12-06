@@ -132,9 +132,9 @@ A fieldset is a form element that looks like a box with a title, labels on the l
 
 #### `--fieldset-border-color`
 The border color for fieldsets. Can be set to `transparent`.
-### `--fieldset-background-color`
+#### `--fieldset-background-color`
 The background color for fieldsets. Can be set to `transparent`.
-### `--fieldset-legend-color`
+#### `--fieldset-legend-color`
 The text color for the title of the fieldset.
 
 ## Scrollbar variables
