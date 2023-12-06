@@ -1,8 +1,8 @@
 # Documentation
 
-## Data-attributes
+# Data-attributes
 
-### `[data-theme]`
+## `[data-theme]`
 
 This data-attribute marks an application as being themed by Dorako UI. As such, almost all styling uses it as part of its selector.
 It can be used to target specific themes, like `[data-theme=bg3]`, but should generally be used to match a prefix like `[data-theme^=bg3]` for two reasons:
@@ -10,22 +10,22 @@ It can be used to target specific themes, like `[data-theme=bg3]`, but should ge
 1. It targets theme variations, like `bg3-brown` and `bg3-blue`
 2. It has a higher specificity
 
-### `[data-color-scheme]`
+## `[data-color-scheme]`
 
 Only two values are valid for this attribute, either `light` or `dark`.
 An application using `[data-color-scheme=dark]` will use adjusted versions of colors (damage colors, degree-of-success colros) to better suit a dark background.
 
-### `[data-theme-color]`
+## `[data-theme-color]`
 
 This data-attribute is controlled by the "Theme color" setting, and is currently added to PC and Vehicle sheets.
 
-### `[data-rarity]`
+## `[data-rarity]`
 
-### `[data-has-footer]`
+## `[data-has-footer]`
 
-## Dorako UI CSS Variables
+# Dorako UI CSS Variables
 
-### Window app variables
+## Window app variables
 
 These variables control the styling of `.window-app` style applications, also known as sheets.
 `--window-app-background`:
@@ -33,13 +33,13 @@ These variables control the styling of `.window-app` style applications, also kn
 `--window-app-border-style`: `1px`, `2px`, `none`
 `--window-app-box-shadow`: `0px 5px 10px black, 0px 5px 30px rgba(0,0,0,0.5)`
 
-### App variables
+## App variables
 
 `--app-background`:
 `--app-border-color`:
 `--app-border-style`:
 
-### Inline variables
+## Inline variables
 
 `--inline-bg`:
 `--inline-border-color`:
@@ -48,7 +48,7 @@ These variables control the styling of `.window-app` style applications, also kn
 `--inline-box-shadow`:
 `--inline-text-shadow`:
 
-### Input variables
+## Input variables
 
 `--input-border-color`:
 `--input-background`:
@@ -57,7 +57,7 @@ These variables control the styling of `.window-app` style applications, also kn
 `--input-focus-outline-color`:
 `--input-text-color`:
 
-### Button variables
+## Button variables
 
 `--button-background`:
 `--button-border-color`:
@@ -77,25 +77,25 @@ These variables control the styling of `.window-app` style applications, also kn
 
 `--button-bright-text-color`:
 
-### Fieldset variables
+## Fieldset variables
 
 `--fieldset-border-color`:
 `--fieldset-background-color`:
 `--fieldset-legend-color`:
 
-### Scrollbar variables
+## Scrollbar variables
 
 `--color-scrollbar`:
 `--color-scrollbar-border`:
 `--color-scrollbar-hover`:
 
-### Accent variables
+## Accent variables
 
 `--accent-text-color`:
 `--accent-color`:
 `--accent-color-dark`:
 
-### Other variables
+## Other variables
 
 `--ornamentation`:
 `--box-shadow`:
