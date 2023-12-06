@@ -9,17 +9,17 @@
 ### Player-colored gradient background
 ```css
 [data-theme^="custom"].message.chat-message {
-  background: linear-gradient(to bottom, color-mix(in srgb, var(--player-color) 40%, transparent) 0, transparent 40%),var(--window-app-background);
+  --window-app-background: linear-gradient(to bottom, color-mix(in srgb, var(--player-color) 40%, transparent) 0, transparent 40%),var(--window-app-background);
 }
 ```
 
 # Using color scheme
 ```css
 [data-theme^="custom"][data-color-scheme="dark"] {
-  background: black;
+  --window-app-background: black;
 }
 
 [data-theme^="custom"][data-color-scheme="light"] {
-  background: white;
+  --window-app-background: white;
 }
 ```
