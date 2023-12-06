@@ -155,6 +155,11 @@ A dark variation of the accent color. Should be suitable as a border.
 #### `--accent-text-color`
 A text color that is readable on top of the accent colors.
 
+## Chat Message variables
+These variables are only available in chat messages.
+#### `--player-color`
+This color is the per-player color configured in the lower left corner of Foundry.
+
 ## Other variables
 
 #### `--sheet-light`
