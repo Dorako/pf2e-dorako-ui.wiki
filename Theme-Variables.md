@@ -30,9 +30,9 @@ Defines the background for sheets.
 #### `--window-app-border-color`
 Defines the border color for sheets.
 
-#### `--window-app-border-style`
+#### `--window-app-border-width`
 Defines the border width for sheets.
-Example values: `0px`, `1px`, `2px`.
+Example values: `0px`, `1px`, `2px`, `thick`.
 
 #### `--window-app-box-shadow`
 Defines the drop-shadow cast by sheets and tooltips.
@@ -48,7 +48,7 @@ The background used for apps.
 #### `--app-border-color`
 The border color, if applicable.
 
-#### `--app-border-style`
+#### `--app-border-width`
 The border width.
 
 ## Inline variables
