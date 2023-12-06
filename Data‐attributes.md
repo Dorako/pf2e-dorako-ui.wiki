@@ -1,5 +1,3 @@
-# Data-attributes
-
 ## `[data-theme]`
 
 This data-attribute marks an application as being themed by Dorako UI. As such, almost all styling uses it as part of its selector.
