@@ -2,8 +2,10 @@
 
 These variables control the styling of `.window-app` style applications, also known as sheets.
 ### `--window-app-background`
+Defines the background for sheets.
 
 ### `--window-app-border-color`
+Defines the border color for sheets.
 
 ### `--window-app-border-style`
 `1px`, `2px`, `none`
@@ -73,6 +75,7 @@ These variables control the styling of `.window-app` style applications, also kn
 
 ## Other variables
 
+### `--sheet`
 ### `--ornamentation`:
 ### `--box-shadow`:
 ### `--icon-border-color`:
