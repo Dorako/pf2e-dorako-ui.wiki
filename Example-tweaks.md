@@ -33,8 +33,9 @@
 ```
 
 # Hiding stuff
-### Sidebar buttons
+### Sidebar tabs for cards and tables
 ```css
+#sidebar-tabs > .item[data-tab=cards],
 #sidebar-tabs > .item[data-tab=tables] {
   display: none;
 }
