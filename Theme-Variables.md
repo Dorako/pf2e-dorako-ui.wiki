@@ -55,7 +55,7 @@ The border width.
 ## Inline variables
 Inlines in the system are the grey boxes you can click to perform certain actions, like rolling a save or posting a check to chat.
 
-#### `--inline-bg`
+#### `--inline-background`
 The background of inlines.
 #### `--inline-border-color`
 The border color of inlines. Can be set to `transparent`.
