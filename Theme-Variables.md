@@ -45,51 +45,86 @@ The drop shadow cast by an inline. Can be set to `none`.
 The shadow cast by text and icons in an inline. Can be set to `none`.
 
 ## Input variables
+The input variables govern text input fields, number input fields, and selects (dropdowns).
 
-### `--input-border-color`:
-### `--input-background`:
+### `--input-background`
+The background of an input.
+### `--input-border-color`
+The border color of an input. Can be set to `transparent`.
 ### `--input-disabled-background`:
+The background used for disabled inputs.
 ### `--input-disabled-border-color`:
+The border color used for disabled inputs. Can be set to `transparent`.
 ### `--input-focus-outline-color`:
+The focus outline color of an input. Is shown when an input is focused by hovering, or being active.
 ### `--input-text-color`:
+The text color for inputs.
 
 ## Button variables
+These variables control the styling for clickable elements.
 
-### `--button-background`:
-### `--button-border-color`:
-### `--button-text-color`:
-### `--button-focus-outline-color`:
-### `--button-hover-background`:
-### `--button-hover-border-color`:
-### `--button-hover-text-color`:
+### Regular buttons
+A regular button might be clicked to cause something to happen, or might be clicked to become the actively selected element in a list of elements. Once active, it cannot be clicked to become inactive again (See toggle button).
+#### `--button-background`
+The background for an inactive button.
+#### `--button-border-color`
+The border color of an inactive button.
+#### `--button-text-color`
+The text color for an inactive button.
+#### `--button-focus-outline-color`
+The focus outline color for a button. Is shown when a button is hovered, or is active.
+#### `--button-hover-background`
+The background for an inactive button that is hovered, or an active button.
+#### `--button-hover-border-color`
+The border color for an inactive button that is hovered, or an active button.
+#### `--button-hover-text-color`
+The text color for an inactive button that is hovered, or an active button.
 
-### `--button-disabled-background`:
-### `--button-disabled-border-color`:
+### Disabled buttons
+#### `--button-disabled-background`
+The background for a disabled button, regardless of whether it is hovered.
+#### `--button-disabled-border-color`
+The border color for a disabled button, regardless of whether it is hovered.
 
-### `--button-toggle-border-color`:
-### `--button-toggle-background`:
-### `--button-toggle-hover-background`:
-### `--button-toggle-hover-border-color`:
+### Toggle buttons
+Toggle buttons once active can be clicked again to become inactive. They should look visually distinct from regular buttons.
 
-### `--button-bright-text-color`:
+#### `--button-toggle-border-color`
+The border color of an inactive toggle button.
+#### `--button-toggle-background`
+The background color of an inactive toggle button.
+#### `--button-toggle-hover-background`
+The background color of an inactive button when hovered, or an active toggle button.
+#### `--button-toggle-hover-border-color`
+The border color of an inactive button when hovered, or an active toggle button.
+
+### Bright buttons
+Bright buttons are functionally the same as regular buttons, but convey that something special happens when clicked.
+This might mark a destructive action like delete, or the default action in a dialog. It can also just be used to visually distinguish a button.
+Bright buttons use the `--accent-color` variables.
 
 ## Fieldset variables
+A fieldset is a form element that looks like a box with a title, labels on the left, and inputs on the right.
 
-### `--fieldset-border-color`:
+#### `--fieldset-border-color`
+The border color for fieldsets. Can be set to `transparent`.
 ### `--fieldset-background-color`:
+The background color for fieldsets. Can be set to `transparent`.
 ### `--fieldset-legend-color`:
+The text color for the title of the fieldset.
 
 ## Scrollbar variables
-
-### `--color-scrollbar`:
-### `--color-scrollbar-border`:
-### `--color-scrollbar-hover`:
+These variables control the styling of the scrollbar. Browsers differ in their implementation of scrollbars, so YMMW.
+#### `--scrollbar-thumb-background`
+The background for the thumb that slides around the track.
+#### `--scrollbar-thumb-border-color`
+The border color for the thumb that slides around the track.
 
 ## Accent variables
-
-### `--accent-text-color`:
-### `--accent-color`:
-### `--accent-color-dark`:
+This is a contrastive color that is used occasionally, but not frequently in the theme.
+#### `--accent-color`
+#### `--accent-color-dark`
+#### `--accent-text-color`
 
 ## Other variables
 
