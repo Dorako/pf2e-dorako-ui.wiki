@@ -31,3 +31,11 @@
   --window-app-background: white;
 }
 ```
+
+# Hiding stuff
+### Sidebar buttons
+```css
+#sidebar-tabs > .item[data-tab=tables] {
+  display: none;
+}
+```
