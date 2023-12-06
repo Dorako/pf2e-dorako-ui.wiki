@@ -2,7 +2,7 @@
 Dorako UX provides a restructuring of NPC sheets, and changes its styling to be controlled by several CSS variables.
 These variables can be set by a theme to create a suitable NPC sheet. Some manual theming might be required for edge cases.
 
-The following code is an example using mostly css keyword colors.
+The following code is an example using mostly css keyword colors. The CSS is scoped such that changes affect only NPC sheets.
 ```css
 [data-theme^="custom"][data-dorako-ui-scope="limited"].dorako-ux.sheet.pf2e.actor.npc {
     --section-background: floralwhite;
