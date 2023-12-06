@@ -1,5 +1,6 @@
 Suggested reading order:
 1. Settings
-2. Data Attributes
-3. Theme Variables
-4. Other Variables
+2. CSS Crash Course
+3. Data Attributes
+4. Theme Variables
+5. Other Variables
