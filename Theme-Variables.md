@@ -83,6 +83,8 @@ The border color used for disabled inputs. Can be set to `transparent`.
 The focus outline color of an input. Is shown when an input is focused by hovering, or being active.
 #### `--input-text-color`
 The text color for inputs.
+#### `--input-box-shadow`
+The box-shadow of an input. Can be set to `none`.
 
 ## Button variables
 These variables control the styling for clickable elements.
